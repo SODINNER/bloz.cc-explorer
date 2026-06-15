@@ -1,0 +1,23 @@
+# Block Zero Block Explorer (explorer.bloz.cc)
+
+> The official mainnet block explorer for Block Zero (BLOZ), a live CPU-mineable RandomX proof-of-work cryptocurrency. Browse blocks, transactions, and addresses, and verify the chain independently. Mainnet has been live since 2026-06-06 06:06:06 UTC.
+
+## What you can do here
+
+- Look up any Block Zero block by height or hash.
+- Inspect transactions and `bz1q…` addresses (balances and history).
+- Verify mining-pool payouts and coinbase outputs on chain.
+- Read the current chain tip / network state.
+
+## Block Zero quick facts
+
+- Coin / ticker: Block Zero / BLOZ
+- Proof-of-work: RandomX (algorithm `rx/blockzero`), CPU-mineable
+- Block time: 10 minutes; max supply 21,000,000 BLOZ; initial reward 50 BLOZ; halving every 210,000 blocks
+- Address format: bech32, prefix `bz` (`bz1q…`)
+
+## Links
+
+- [Project home](https://bloz.cc): what Block Zero is and how to mine it.
+- [Mining pool](https://pool.bloz.cc): CPU mining pool with one-line installers.
+- [Browser wallet](https://wallet.bloz.cc): generate a `bz1q…` address.

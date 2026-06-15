@@ -1,0 +1,18 @@
+{
+    "coinbase_tags": {
+        "/bloz.cc/": {
+            "name": "bloz.cc",
+            "link": "https://pool.bloz.cc"
+        },
+        "/bz-pool/": {
+            "name": "bloz.cc (legacy tag)",
+            "link": "https://pool.bloz.cc"
+        }
+    },
+    "payout_addresses": {
+        "bz1q276juzwk4qs99nmjq5tcxmqqv7e2p4xgmeqtm4": {
+            "name": "bloz.cc operator",
+            "link": "https://pool.bloz.cc"
+        }
+    }
+}
